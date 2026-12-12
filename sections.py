@@ -86,6 +86,22 @@ def hero_visual(C):
     title = hero.get("title") or "From materials to semiconductor devices"
     subtitle = hero.get("subtitle") or ""
     source = hero.get("source_url") or main.get("source_url")
+    if hero.get('layout') == 'wafer':
+        def panel(figure):
+            return (_figure_window(figure, "wafer-panel", eager=True)
+                    + '<small>' + _e(figure.get("label")) + '</small>')
+        return (
+            '<figure class="hero-science wafer-feature">'
+            '<div class="hero-science-topline"><span>Research in focus</span>'
+            '<span class="hero-science-mark" aria-hidden="true">↗</span></div>'
+            '<div class="wafer-grid"><div>' + panel(main) + '</div><div>'
+            + panel(detail) + panel(additional) + '</div></div>'
+            '<figcaption class="hero-science-caption"><div>'
+            + f'<strong>{_e(title)}</strong><p>{_e(subtitle)}</p></div>'
+            + _external(source, 'Paper <span aria-hidden="true">↗</span>',
+                        'hero-science-source', 'Read the wafer-scale transistor paper')
+            + '</figcaption></figure>'
+        )
     detail_html = ""
     if detail.get("src"):
         companion = (

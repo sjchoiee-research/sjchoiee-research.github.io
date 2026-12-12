@@ -1,5 +1,5 @@
 {
-  "updated": "2026-09-23",
+  "updated": "2026-12-12",
   "profile": {
     "metadata": {
       "checked_at": "2026-09-23",
@@ -77,16 +77,19 @@
         "id": "transistors-3d",
         "title": "Advanced transistors & 3D integration",
         "short": "New device structures and low-temperature processes for vertically integrated electronics.",
-        "description": "We investigate transistor structures and fabrication routes for building multiple device layers within a limited footprint. Current directions include low-temperature silicon and germanium processing, laser recrystallization and gate-all-around devices for monolithic 3D integration. The aim is to connect material quality and transistor operation with the processing constraints of vertical integration, developing building blocks for densely integrated, energy-efficient electronic systems.",
+        "description": "We study how transistor structure and processing shape the way a device switches. In amorphous oxide transistors, plasma treatment creates regions rich in oxygen vacancies. We use the resulting two-step turn-on to implement three logic states. For vertical integration, we also study low-temperature processing of silicon and germanium, laser recrystallization and gate-all-around devices. These methods let us build upper device layers while limiting heat exposure in the layers below.",
         "keywords": [
           "Monolithic 3D",
           "Laser recrystallization",
           "GAA",
-          "Si/Ge"
+          "Si/Ge",
+          "Ternary logic",
+          "Oxide transistors"
         ],
         "sources": [
           "https://ee.kookmin.ac.kr/community/board/ee_news/371",
-          "https://ee.kookmin.ac.kr/community/board/ee_news/342"
+          "https://ee.kookmin.ac.kr/community/board/ee_news/342",
+          "https://doi.org/10.1039/D6MH02102F"
         ]
       },
       {
@@ -110,17 +113,19 @@
         "id": "memory-neuromorphic",
         "title": "Memory & neuromorphic devices",
         "short": "Charge storage, device reliability and electronic elements that emulate synaptic behavior.",
-        "description": "Our memory research examines how charge is stored, retained and controlled in semiconductor devices. Topics include the early retention behavior of vertical NAND flash and floating-gate memories made with metallic and semiconducting carbon nanotubes. In related collaborative work, CNT devices are used to emulate synaptic behavior, connecting measured device characteristics with simulations of learning systems. These studies address both information storage and alternative approaches to computation.",
+        "description": "We study how semiconductor devices store and retain charge, from vertical NAND flash to floating-gate memories made with metallic and semiconducting carbon nanotubes. For neuromorphic computing, we investigate how closely a device can reproduce the behavior of a synapse. In IGZO memristors, we study how the layer between the electrode and the oxide affects both the uniformity of conductance changes and how long each state lasts.",
         "keywords": [
           "Floating-gate memory",
           "3D NAND",
           "Charge retention",
-          "Neuromorphic devices"
+          "Neuromorphic devices",
+          "IGZO memristors"
         ],
         "sources": [
           "https://ee.kookmin.ac.kr/community/board/ee_news/276",
           "https://ee.kookmin.ac.kr/community/board/ee_news/63?pn=27rssrssrssrss",
-          "https://kookmin.ac.kr/comm/board/user/be8e117863cfd580d7ed5931a799207c/view.do?dataSeq=1065521"
+          "https://kookmin.ac.kr/comm/board/user/be8e117863cfd580d7ed5931a799207c/view.do?dataSeq=1065521",
+          "https://doi.org/10.1002/aelm.70579"
         ],
         "source_note": "The neuromorphic university interview was available as indexed full text; the original press article was also opened at https://www.yna.co.kr/view/AKR20170323063200063 ."
       },
@@ -206,143 +211,243 @@
   },
   "publications": [
     {
-      "id": "journal-4ba7b7b1596a",
+      "id": "journal-d266b5fb3cc3",
       "type": "journal",
-      "title": "Wafer-Scale Split-Channel a-IGZO TFTs for Hump-Free and Stress-Robust Operation",
-      "authors": "S.-J. Park, H.-I. Yang, Y. Lee, H. Lee, J. Y. Im, D. H. Kim, Y. J. Lee, M.-H. Kang, S.-J. Choi",
-      "authors_list": [
-        "S.-J. Park",
-        "H.-I. Yang",
-        "Y. Lee",
-        "H. Lee",
-        "J. Y. Im",
-        "D. H. Kim",
-        "Y. J. Lee",
-        "M.-H. Kang",
-        "S.-J. Choi"
+      "title": "Oxygen-vacancy-rich plasma-modified regions enable monolithic ternary logic in amorphous oxide transistors",
+      "year": 2026,
+      "source_url": "https://doi.org/10.1039/D6MH02102F",
+      "source_urls": [
+        "https://doi.org/10.1039/D6MH02102F",
+        "https://api.crossref.org/works/10.1039/D6MH02102F"
       ],
+      "selected": false,
+      "venue": "Materials Horizons",
+      "authors": "Jeong Yeon Im, So-Jeong Park, Seonghyeon Jeong, Hanbin Lee, Ji Won Park, Youngmin Kim, Minji Choi, Dae Hwan Kim, Yoon Jung Lee, Junjong Lee, Min-Ho Kang, Hideo Hosono, Junghwan Kim, Sung-Jin Choi",
+      "authors_list": [
+        "Jeong Yeon Im",
+        "So-Jeong Park",
+        "Seonghyeon Jeong",
+        "Hanbin Lee",
+        "Ji Won Park",
+        "Youngmin Kim",
+        "Minji Choi",
+        "Dae Hwan Kim",
+        "Yoon Jung Lee",
+        "Junjong Lee",
+        "Min-Ho Kang",
+        "Hideo Hosono",
+        "Junghwan Kim",
+        "Sung-Jin Choi"
+      ],
+      "doi": "10.1039/D6MH02102F",
+      "doi_url": "https://doi.org/10.1039/D6MH02102F",
+      "status": "Accepted manuscript",
+      "bibliographic_details": "Accepted manuscript"
+    },
+    {
+      "id": "journal-adbaac5fd4c7",
+      "type": "journal",
+      "title": "Oxygen Vacancy Engineering for Enhanced Remanent Polarization and Memory Window in a-IGZO/HZO Ferroelectric Field-Effect Transistors",
+      "year": 2026,
+      "source_url": "https://doi.org/10.1021/acsami.6c15029",
+      "source_urls": [
+        "https://doi.org/10.1021/acsami.6c15029",
+        "https://pubmed.ncbi.nlm.nih.gov/42879789/",
+        "https://api.crossref.org/works/10.1021/acsami.6c15029"
+      ],
+      "selected": false,
+      "venue": "ACS Applied Materials & Interfaces",
+      "authors": "Hyojin Yang, Hwan Jin Kim, Haneul Lee, Dae Hwan Kim, Sung-Jin Choi, Dong Myong Kim, Yoon Jung Lee, Min-Kyu Park, Sung Yun Woo, Haesung Kim, Jong-Ho Bae",
+      "authors_list": [
+        "Hyojin Yang",
+        "Hwan Jin Kim",
+        "Haneul Lee",
+        "Dae Hwan Kim",
+        "Sung-Jin Choi",
+        "Dong Myong Kim",
+        "Yoon Jung Lee",
+        "Min-Kyu Park",
+        "Sung Yun Woo",
+        "Haesung Kim",
+        "Jong-Ho Bae"
+      ],
+      "doi": "10.1021/acsami.6c15029",
+      "doi_url": "https://doi.org/10.1021/acsami.6c15029",
+      "volume": "18",
+      "issue": "42",
+      "pages": "58600–58608",
+      "bibliographic_details": "18(42), 58600–58608"
+    },
+    {
+      "id": "journal-4fa45c41c4a4",
+      "type": "journal",
+      "title": "Backside Signal Intracell Routing Beyond Backside Power Delivery for Angstrom Nodes",
+      "year": 2026,
+      "source_url": "https://doi.org/10.1109/TVLSI.2026.3715860",
+      "source_urls": [
+        "https://doi.org/10.1109/TVLSI.2026.3715860",
+        "https://api.crossref.org/works/10.1109/TVLSI.2026.3715860"
+      ],
+      "selected": false,
+      "venue": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
+      "authors": "Junjong Lee, Dae-Hwan Kim, Sung-Jin Choi, Yoon Jung Lee",
+      "authors_list": [
+        "Junjong Lee",
+        "Dae-Hwan Kim",
+        "Sung-Jin Choi",
+        "Yoon Jung Lee"
+      ],
+      "doi": "10.1109/TVLSI.2026.3715860",
+      "doi_url": "https://doi.org/10.1109/TVLSI.2026.3715860",
+      "volume": "34",
+      "issue": "10",
+      "pages": "3268–3277",
+      "bibliographic_details": "34(10), 3268–3277"
+    },
+    {
+      "id": "journal-075e59374c90",
+      "type": "journal",
+      "title": "Impact of proton irradiation on SiNx and Si–SiO2 interfaces in FLASH memory cell",
+      "year": 2026,
+      "source_url": "https://doi.org/10.1016/j.net.2026.104433",
+      "source_urls": [
+        "https://doi.org/10.1016/j.net.2026.104433",
+        "https://api.crossref.org/works/10.1016/j.net.2026.104433"
+      ],
+      "selected": false,
+      "venue": "Nuclear Engineering and Technology",
+      "authors": "Haesung Kim, Junseong Park, Jisung Im, Hansol Kim, Yu-Mi Kim, Kwanseo Park, Sung-Jin Choi, Dae Hwan Kim, Dong Myong Kim, Young Jun Yoon, Sung Yun Woo, Jong-Ho Bae",
+      "authors_list": [
+        "Haesung Kim",
+        "Junseong Park",
+        "Jisung Im",
+        "Hansol Kim",
+        "Yu-Mi Kim",
+        "Kwanseo Park",
+        "Sung-Jin Choi",
+        "Dae Hwan Kim",
+        "Dong Myong Kim",
+        "Young Jun Yoon",
+        "Sung Yun Woo",
+        "Jong-Ho Bae"
+      ],
+      "doi": "10.1016/j.net.2026.104433",
+      "doi_url": "https://doi.org/10.1016/j.net.2026.104433",
+      "volume": "58",
+      "issue": "10",
+      "article_number": "104433",
+      "bibliographic_details": "58(10), 104433"
+    },
+    {
+      "id": "journal-444221118d03",
+      "type": "journal",
+      "title": "Oxygen-Scavenging-Driven Interlayer Engineering for Balancing Linearity and Retention in IGZO Synaptic Memristors",
+      "year": 2026,
+      "source_url": "https://doi.org/10.1002/aelm.70579",
+      "source_urls": [
+        "https://doi.org/10.1002/aelm.70579",
+        "https://silk.kookmin.ac.kr/myboard/sub3_1",
+        "https://api.crossref.org/works/10.1002/aelm.70579"
+      ],
+      "selected": false,
       "venue": "Advanced Electronic Materials",
-      "year": 2026,
-      "doi": null,
-      "doi_url": null,
-      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_1",
-      "source_urls": [
-        "https://silk.kookmin.ac.kr/myboard/sub3_1"
+      "authors": "Jae Woo Lee, Dong Hyeop Shin, Seung Joo Myoung, Soohong Eo, Wonjung Kim, Seeun Lee, Changwook Kim, Junjong Lee, Yoon Jung Lee, Sung-Jin Choi, Sungjun Kim, Dae Hwan Kim",
+      "authors_list": [
+        "Jae Woo Lee",
+        "Dong Hyeop Shin",
+        "Seung Joo Myoung",
+        "Soohong Eo",
+        "Wonjung Kim",
+        "Seeun Lee",
+        "Changwook Kim",
+        "Junjong Lee",
+        "Yoon Jung Lee",
+        "Sung-Jin Choi",
+        "Sungjun Kim",
+        "Dae Hwan Kim"
       ],
-      "selected": false,
-      "bibliographic_details": ""
+      "doi": "10.1002/aelm.70579",
+      "doi_url": "https://doi.org/10.1002/aelm.70579",
+      "article_number": "e70579",
+      "bibliographic_details": "e70579"
     },
     {
-      "id": "journal-b260eb1f45af",
+      "id": "journal-0a80f2b8b6dc",
       "type": "journal",
-      "title": "Tellurium-based materials for nanoelectronics: applications, challenges, and outlooks",
-      "authors": "J. Y. Kim, S. H. Park, H. J. Yang, M. W. Kim, D. H. Kim, S. -J. Choi, Y. J. Lee",
-      "authors_list": [
-        "J. Y. Kim",
-        "S. H. Park",
-        "H. J. Yang",
-        "M. W. Kim",
-        "D. H. Kim",
-        "S. -J. Choi",
-        "Y. J. Lee"
-      ],
-      "venue": "Microstructures",
+      "title": "Unveiling charge trapping dynamics in SiO2/HfZrOX–based ferroelectric field–effect–transistors to minimize read–after–write latency",
       "year": 2026,
-      "volume": "6",
-      "doi": null,
-      "doi_url": null,
-      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_1",
+      "source_url": "https://doi.org/10.1016/j.cap.2026.06.007",
       "source_urls": [
-        "https://silk.kookmin.ac.kr/myboard/sub3_1"
+        "https://doi.org/10.1016/j.cap.2026.06.007",
+        "https://api.crossref.org/works/10.1016/j.cap.2026.06.007"
       ],
       "selected": false,
-      "bibliographic_details": "vol.6"
+      "venue": "Current Applied Physics",
+      "authors": "Haesung Kim, Hyojin Yang, Yubin Choi, Hwanjin Kim, Yoon Jung Lee, Sung-Jin Choi, Dae Hwan Kim, Dong Myong Kim, Daewoong Kwon, Jong-Ho Bae",
+      "authors_list": [
+        "Haesung Kim",
+        "Hyojin Yang",
+        "Yubin Choi",
+        "Hwanjin Kim",
+        "Yoon Jung Lee",
+        "Sung-Jin Choi",
+        "Dae Hwan Kim",
+        "Dong Myong Kim",
+        "Daewoong Kwon",
+        "Jong-Ho Bae"
+      ],
+      "doi": "10.1016/j.cap.2026.06.007",
+      "doi_url": "https://doi.org/10.1016/j.cap.2026.06.007",
+      "volume": "89",
+      "pages": "181–185",
+      "bibliographic_details": "89, 181–185"
     },
     {
-      "id": "journal-33e41a55546e",
+      "id": "journal-d0e8c7695693",
       "type": "journal",
-      "title": "Programmable ferroelectric rectifier for reliable and efficient neuromorphic crossbar array",
-      "authors": "Y. M. Kim, Y. J. Lee, J. W. Yang, B. S. Kim, S. J. Kim, J. H. Kim, I. H. Im, J. Y. Kim, H. Rui, H. S. Kim, C. W. Bark, M. H. Park, D. H. Kim, S. -J Choi, J. J. Yang, S. H. Lee & H. W. Jang",
-      "authors_list": [
-        "Y. M. Kim",
-        "Y. J. Lee",
-        "J. W. Yang",
-        "B. S. Kim",
-        "S. J. Kim",
-        "J. H. Kim",
-        "I. H. Im",
-        "J. Y. Kim",
-        "H. Rui",
-        "H. S. Kim",
-        "C. W. Bark",
-        "M. H. Park",
-        "D. H. Kim",
-        "S. -J Choi",
-        "J. J. Yang",
-        "S. H. Lee",
-        "H. W. Jang"
-      ],
-      "venue": "Nature Communications",
+      "title": "Analysis of spatial distribution of remnant polarization in inverted staggered a-IGZO/HZO ferroelectric thin-film transistor using capacitance-voltage characteristics",
       "year": 2026,
-      "doi": null,
-      "doi_url": null,
-      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_1",
+      "source_url": "https://doi.org/10.1016/j.sse.2026.109358",
       "source_urls": [
-        "https://silk.kookmin.ac.kr/myboard/sub3_1"
+        "https://doi.org/10.1016/j.sse.2026.109358",
+        "https://api.crossref.org/works/10.1016/j.sse.2026.109358"
       ],
       "selected": false,
-      "bibliographic_details": ""
-    },
-    {
-      "id": "journal-86c8158f1306",
-      "type": "journal",
-      "title": "Lateral Profile of Doping Concentration Extracted From the C-V Characteristics in Self-Aligned Top-Gate Coplanar InGaZnO Thin-Film Transistors",
-      "authors": "S. J. Myoung, C. I. Ryoo, J. Park, D. H. Shin, S. H. Noh, S. H. Jung, S. Eo, W. Kim, S. J. Yun, J. M. Soh, Y. S. Park, C. Kim, D. M. Kim, S.-J. Choi, Y. J. Lee, I. Song, D. H. Kim",
+      "venue": "Solid-State Electronics",
+      "authors": "Hwan Jin Kim, Hyojin Yang, Haesung Kim, Sejun Park, Ha-Neul Lee, Sung-Jin Choi, Dong Myong Kim, Dae Hwan Kim, Min-Kyu Park, Jong-Ho Bae",
       "authors_list": [
-        "S. J. Myoung",
-        "C. I. Ryoo",
-        "J. Park",
-        "D. H. Shin",
-        "S. H. Noh",
-        "S. H. Jung",
-        "S. Eo",
-        "W. Kim",
-        "S. J. Yun",
-        "J. M. Soh",
-        "Y. S. Park",
-        "C. Kim",
-        "D. M. Kim",
-        "S.-J. Choi",
-        "Y. J. Lee",
-        "I. Song",
-        "D. H. Kim"
+        "Hwan Jin Kim",
+        "Hyojin Yang",
+        "Haesung Kim",
+        "Sejun Park",
+        "Ha-Neul Lee",
+        "Sung-Jin Choi",
+        "Dong Myong Kim",
+        "Dae Hwan Kim",
+        "Min-Kyu Park",
+        "Jong-Ho Bae"
       ],
-      "venue": "Advanced Electronic Materials",
-      "year": 2026,
-      "doi": null,
-      "doi_url": null,
-      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_1",
-      "source_urls": [
-        "https://silk.kookmin.ac.kr/myboard/sub3_1"
-      ],
-      "selected": false,
-      "bibliographic_details": ""
+      "doi": "10.1016/j.sse.2026.109358",
+      "doi_url": "https://doi.org/10.1016/j.sse.2026.109358",
+      "volume": "235",
+      "article_number": "109358",
+      "bibliographic_details": "235, 109358"
     },
     {
       "id": "journal-4f92144b0f80",
       "type": "journal",
       "title": "Highly Operable Ferroelectric Tunnel Junctions via Domain-Engineered Ferroelectrics and Interfacial Oxide Control",
-      "authors": "S. Ha, H. Yang, S. Park, M. Kim, D. M. Kim, J. Lee, D. H. Kim, S. -J. Choi, Y. J. Lee",
+      "authors": "Sanghun Ha, Hyojin Yang, Sungho Park, Minwoo Kim, Dong Myong Kim, Junjong Lee, Dae Hwan Kim, Sung-Jin Choi, Yoon Jung Lee",
       "authors_list": [
-        "S. Ha",
-        "H. Yang",
-        "S. Park",
-        "M. Kim",
-        "D. M. Kim",
-        "J. Lee",
-        "D. H. Kim",
-        "S. -J. Choi",
-        "Y. J. Lee"
+        "Sanghun Ha",
+        "Hyojin Yang",
+        "Sungho Park",
+        "Minwoo Kim",
+        "Dong Myong Kim",
+        "Junjong Lee",
+        "Dae Hwan Kim",
+        "Sung-Jin Choi",
+        "Yoon Jung Lee"
       ],
       "venue": "ACS Applied Electronic Materials",
       "year": 2026,
@@ -350,27 +455,97 @@
       "doi_url": "https://doi.org/10.1021/acsaelm.6c00903",
       "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_1",
       "source_urls": [
-        "https://silk.kookmin.ac.kr/myboard/sub3_1"
+        "https://silk.kookmin.ac.kr/myboard/sub3_1",
+        "https://doi.org/10.1021/acsaelm.6c00903",
+        "https://api.crossref.org/works/10.1021/acsaelm.6c00903",
+        "https://pubs.acs.org/doi/10.1021/acsaelm.6c00903"
       ],
       "selected": false,
-      "bibliographic_details": ""
+      "bibliographic_details": "8(13), 5674–5683",
+      "volume": "8",
+      "issue": "13",
+      "pages": "5674–5683"
+    },
+    {
+      "id": "journal-96dd82289335",
+      "type": "journal",
+      "title": "Characterization of Low-Temperature Intrinsic Field-Effect Mobility With Contact Resistances in Amorphous InGaZnO Thin Film Transistors",
+      "authors": "Haesung Kim, Ju Young Park, Seung Hyeop Han, Hyojin Yang, Yoon Jung Lee, Sung-Jin Choi, Dae Hwan Kim, Jong-Ho Bae, Dong Myong Kim",
+      "authors_list": [
+        "Haesung Kim",
+        "Ju Young Park",
+        "Seung Hyeop Han",
+        "Hyojin Yang",
+        "Yoon Jung Lee",
+        "Sung-Jin Choi",
+        "Dae Hwan Kim",
+        "Jong-Ho Bae",
+        "Dong Myong Kim"
+      ],
+      "venue": "IEEE Transactions on Electron Devices",
+      "year": 2026,
+      "doi": "10.1109/TED.2026.3691120",
+      "doi_url": "https://doi.org/10.1109/TED.2026.3691120",
+      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_1",
+      "source_urls": [
+        "https://silk.kookmin.ac.kr/myboard/sub3_1",
+        "https://doi.org/10.1109/TED.2026.3691120",
+        "https://api.crossref.org/works/10.1109/TED.2026.3691120"
+      ],
+      "selected": false,
+      "bibliographic_details": "73(7), 4341–4345",
+      "volume": "73",
+      "issue": "7",
+      "pages": "4341–4345"
+    },
+    {
+      "id": "journal-29aea7ea8603",
+      "type": "journal",
+      "title": "Characterization of trap dynamics via transient response in amorphous InGaZnO thin-film transistors",
+      "year": 2026,
+      "source_url": "https://doi.org/10.1063/5.0332203",
+      "source_urls": [
+        "https://doi.org/10.1063/5.0332203",
+        "https://api.crossref.org/works/10.1063/5.0332203"
+      ],
+      "selected": false,
+      "venue": "Applied Physics Letters",
+      "authors": "Yubin Choi, Hyojin Yang, Hwan Jin Kim, Sejun Park, Yoon Jung Lee, Sung-Jin Choi, Dae Hwan Kim, Dong Myong Kim, Haesung Kim, Jong-Ho Bae",
+      "authors_list": [
+        "Yubin Choi",
+        "Hyojin Yang",
+        "Hwan Jin Kim",
+        "Sejun Park",
+        "Yoon Jung Lee",
+        "Sung-Jin Choi",
+        "Dae Hwan Kim",
+        "Dong Myong Kim",
+        "Haesung Kim",
+        "Jong-Ho Bae"
+      ],
+      "doi": "10.1063/5.0332203",
+      "doi_url": "https://doi.org/10.1063/5.0332203",
+      "volume": "128",
+      "issue": "24",
+      "article_number": "243505",
+      "bibliographic_details": "128(24), 243505"
     },
     {
       "id": "journal-65d742825d7c",
       "type": "journal",
       "title": "Effects of the Oxygen Content of a-IGZO Field-Effect Transistors on Their Density of States and Dopant Concentration Lateral Profile Regarding Oxygen Scavenging",
-      "authors": "S. H. Jeon, W. Kim, S.Kim, S. J. Myoung, D. H. Shin, D. M. Kim, S.-J. Choi, Y. J. Lee, C. Kim, D. H. Kim",
+      "authors": "Seong Hoon Jeon, Wonjung Kim, Seungki Kim, Seung Joo Myoung, Dong Hyeop Shin, Dong Myong Kim, Sung-Jin Choi, Yoon Jung Lee, Changwook Kim, Dae Hwan Kim",
       "authors_list": [
-        "S. H. Jeon",
-        "W. Kim",
-        "S.Kim",
-        "S. J. Myoung",
-        "D. H. Shin",
-        "D. M. Kim",
-        "S.-J. Choi",
-        "Y. J. Lee",
-        "C. Kim",
-        "D. H. Kim"
+        "Seong Hoon Jeon",
+        "Wonjung Kim",
+        "Seungki Kim",
+        "Seung Joo Myoung",
+        "Dong Hyeop Shin",
+        "Dong Myong Kim",
+        "Sung-Jin Choi",
+        "Yoon Jung Lee",
+        "Changwook Kim",
+        "Dae Hwan Kim"
       ],
       "venue": "IEEE Access",
       "year": 2026,
@@ -379,92 +554,418 @@
       "doi_url": "https://doi.org/10.1109/ACCESS.2026.3701834",
       "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_1",
       "source_urls": [
-        "https://silk.kookmin.ac.kr/myboard/sub3_1"
+        "https://silk.kookmin.ac.kr/myboard/sub3_1",
+        "https://doi.org/10.1109/ACCESS.2026.3701834",
+        "https://api.crossref.org/works/10.1109/ACCESS.2026.3701834"
       ],
       "selected": false,
-      "bibliographic_details": "vol.14"
+      "bibliographic_details": "14, 87829–87837",
+      "pages": "87829–87837"
     },
     {
-      "id": "journal-e1163bb18c78",
+      "id": "journal-86c8158f1306",
       "type": "journal",
-      "title": "Defect-mediated enhancement of memory window in IGZO-channel ferroelectric field effect transistors",
-      "authors": "H. Yang, H. Kim, H. J. Kim, D. M. Kim, S. -J. Choi, D. H. Kim, Y. J. Lee, J. -H. Bae",
+      "title": "Lateral Profile of Doping Concentration Extracted From the C-V Characteristics in Self-Aligned Top-Gate Coplanar InGaZnO Thin-Film Transistors",
+      "authors": "Seung Joo Myoung, Chang Il Ryoo, Jingyu Park, Dong Hyeop Shin, Su Han Noh, Sae Him Jung, Soohong Eo, Wonjung Kim, Sung Jun Yun, Jae Moon Soh, Yoo Seok Park, Changwook Kim, Dong Myong Kim, Sung-Jin Choi, Yoon Jung Lee, Ickhyun Song, Dae Hwan Kim",
       "authors_list": [
-        "H. Yang",
-        "H. Kim",
-        "H. J. Kim",
-        "D. M. Kim",
-        "S. -J. Choi",
-        "D. H. Kim",
-        "Y. J. Lee",
-        "J. -H. Bae"
+        "Seung Joo Myoung",
+        "Chang Il Ryoo",
+        "Jingyu Park",
+        "Dong Hyeop Shin",
+        "Su Han Noh",
+        "Sae Him Jung",
+        "Soohong Eo",
+        "Wonjung Kim",
+        "Sung Jun Yun",
+        "Jae Moon Soh",
+        "Yoo Seok Park",
+        "Changwook Kim",
+        "Dong Myong Kim",
+        "Sung-Jin Choi",
+        "Yoon Jung Lee",
+        "Ickhyun Song",
+        "Dae Hwan Kim"
       ],
-      "venue": "Materials Science in Semiconductor Processing",
+      "venue": "Advanced Electronic Materials",
       "year": 2026,
-      "volume": "204",
-      "doi": null,
-      "doi_url": null,
+      "doi": "10.1002/aelm.202500841",
+      "doi_url": "https://doi.org/10.1002/aelm.202500841",
       "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_1",
       "source_urls": [
         "https://silk.kookmin.ac.kr/myboard/sub3_1",
-        "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7epJAS4AAAAJ&cstart=800&pagesize=100&citation_for_view=7epJAS4AAAAJ:vbXHVlkJBrwC"
+        "https://doi.org/10.1002/aelm.202500841",
+        "https://api.crossref.org/works/10.1002/aelm.202500841"
       ],
       "selected": false,
-      "bibliographic_details": "vol.204"
+      "bibliographic_details": "12(10), e00841",
+      "volume": "12",
+      "issue": "10",
+      "article_number": "e00841"
     },
     {
       "id": "journal-284b389c1d61",
       "type": "journal",
       "title": "Characterization of a 10 × 10 Amorphous-InGaZnO Memristor Crossbar Array and Its Binary-Neural-Network Performance for 1T1M Integration",
-      "authors": "S. J. Myoung, D. H. Shin, T. J. Yang, J. W. Lee, S. Eo, W. Kim, C. Kim, Y. J. Lee, S.-J. Choi, D. M. Kim, I. Song ,D. H. Kim",
+      "authors": "Seung Joo Myoung, Dong Hyeop Shin, Tae Jun Yang, Jae Woo Lee, Soohong Eo, Wonjung Kim, Changwook Kim, Yoon Jung Lee, Sung-Jin Choi, Dong Myong Kim, Ickhyun Song, Dae Hwan Kim",
       "authors_list": [
-        "S. J. Myoung",
-        "D. H. Shin",
-        "T. J. Yang",
-        "J. W. Lee",
-        "S. Eo",
-        "W. Kim",
-        "C. Kim",
-        "Y. J. Lee",
-        "S.-J. Choi",
-        "D. M. Kim",
-        "I. Song",
-        "D. H. Kim"
+        "Seung Joo Myoung",
+        "Dong Hyeop Shin",
+        "Tae Jun Yang",
+        "Jae Woo Lee",
+        "Soohong Eo",
+        "Wonjung Kim",
+        "Changwook Kim",
+        "Yoon Jung Lee",
+        "Sung-Jin Choi",
+        "Dong Myong Kim",
+        "Ickhyun Song",
+        "Dae Hwan Kim"
       ],
-      "venue": "IEEE Transactions on Electronic Devices",
+      "venue": "IEEE Transactions on Electron Devices",
+      "year": 2026,
+      "doi": "10.1109/TED.2026.3671238",
+      "doi_url": "https://doi.org/10.1109/TED.2026.3671238",
+      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_1",
+      "source_urls": [
+        "https://silk.kookmin.ac.kr/myboard/sub3_1",
+        "https://doi.org/10.1109/TED.2026.3671238",
+        "https://api.crossref.org/works/10.1109/TED.2026.3671238"
+      ],
+      "selected": false,
+      "bibliographic_details": "73(5), 3050–3057",
+      "volume": "73",
+      "issue": "5",
+      "pages": "3050–3057"
+    },
+    {
+      "id": "journal-4ba7b7b1596a",
+      "type": "journal",
+      "title": "Wafer-Scale Split-Channel a-IGZO TFTs for Hump-Free and Stress-Robust Operation",
+      "authors": "So-Jeong Park, Hyo-In Yang, Yongwoo Lee, Hanbin Lee, Jeong Yeon Im, Dae Hwan Kim, Yoon Jung Lee, Min-Ho Kang, Sung-Jin Choi",
+      "authors_list": [
+        "So-Jeong Park",
+        "Hyo-In Yang",
+        "Yongwoo Lee",
+        "Hanbin Lee",
+        "Jeong Yeon Im",
+        "Dae Hwan Kim",
+        "Yoon Jung Lee",
+        "Min-Ho Kang",
+        "Sung-Jin Choi"
+      ],
+      "venue": "Advanced Electronic Materials",
+      "year": 2026,
+      "doi": "10.1002/aelm.202500852",
+      "doi_url": "https://doi.org/10.1002/aelm.202500852",
+      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_1",
+      "source_urls": [
+        "https://silk.kookmin.ac.kr/myboard/sub3_1",
+        "https://doi.org/10.1002/aelm.202500852",
+        "https://api.crossref.org/works/10.1002/aelm.202500852"
+      ],
+      "selected": false,
+      "bibliographic_details": "12(8), e00852",
+      "volume": "12",
+      "issue": "8",
+      "article_number": "e00852"
+    },
+    {
+      "id": "journal-33e41a55546e",
+      "type": "journal",
+      "title": "Programmable ferroelectric rectifier for reliable and efficient neuromorphic crossbar array",
+      "authors": "Youngmin Kim, Yoon Jung Lee, Jiwoong Yang, Byungsoo Kim, Seung Ju Kim, Jaehyun Kim, Inhyuk Im, Jae Young Kim, He Rui, Haesung Kim, Chung Wung Bark, Min Hyuk Park, Dae Hwan Kim, Sung-Jin Choi, J. Joshua Yang, Sanghan Lee, Ho Won Jang",
+      "authors_list": [
+        "Youngmin Kim",
+        "Yoon Jung Lee",
+        "Jiwoong Yang",
+        "Byungsoo Kim",
+        "Seung Ju Kim",
+        "Jaehyun Kim",
+        "Inhyuk Im",
+        "Jae Young Kim",
+        "He Rui",
+        "Haesung Kim",
+        "Chung Wung Bark",
+        "Min Hyuk Park",
+        "Dae Hwan Kim",
+        "Sung-Jin Choi",
+        "J. Joshua Yang",
+        "Sanghan Lee",
+        "Ho Won Jang"
+      ],
+      "venue": "Nature Communications",
+      "year": 2026,
+      "doi": "10.1038/s41467-026-70727-2",
+      "doi_url": "https://doi.org/10.1038/s41467-026-70727-2",
+      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_1",
+      "source_urls": [
+        "https://silk.kookmin.ac.kr/myboard/sub3_1",
+        "https://doi.org/10.1038/s41467-026-70727-2",
+        "https://api.crossref.org/works/10.1038/s41467-026-70727-2"
+      ],
+      "selected": false,
+      "bibliographic_details": "17(1), 6377",
+      "volume": "17",
+      "issue": "1",
+      "article_number": "6377"
+    },
+    {
+      "id": "journal-e1163bb18c78",
+      "type": "journal",
+      "title": "Defect-mediated enhancement of memory window in IGZO-channel ferroelectric field effect transistors",
+      "authors": "Hyojin Yang, Haesung Kim, Hwan Jin Kim, Dong Myong Kim, Sung-Jin Choi, Dae Hwan Kim, Yoon Jung Lee, Jong-Ho Bae",
+      "authors_list": [
+        "Hyojin Yang",
+        "Haesung Kim",
+        "Hwan Jin Kim",
+        "Dong Myong Kim",
+        "Sung-Jin Choi",
+        "Dae Hwan Kim",
+        "Yoon Jung Lee",
+        "Jong-Ho Bae"
+      ],
+      "venue": "Materials Science in Semiconductor Processing",
+      "year": 2026,
+      "volume": "204",
+      "doi": "10.1016/j.mssp.2025.110268",
+      "doi_url": "https://doi.org/10.1016/j.mssp.2025.110268",
+      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_1",
+      "source_urls": [
+        "https://silk.kookmin.ac.kr/myboard/sub3_1",
+        "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7epJAS4AAAAJ&cstart=800&pagesize=100&citation_for_view=7epJAS4AAAAJ:vbXHVlkJBrwC",
+        "https://doi.org/10.1016/j.mssp.2025.110268",
+        "https://api.crossref.org/works/10.1016/j.mssp.2025.110268"
+      ],
+      "selected": false,
+      "bibliographic_details": "204, 110268",
+      "article_number": "110268"
+    },
+    {
+      "id": "journal-b260eb1f45af",
+      "type": "journal",
+      "title": "Tellurium-based materials for nanoelectronics: applications, challenges, and outlooks",
+      "authors": "Jae Young Kim, Sung Ho Park, Hyo Jin Yang, Min Woo Kim, Dae Hwan Kim, Sung-Jin Choi, Yoon Jung Lee",
+      "authors_list": [
+        "Jae Young Kim",
+        "Sung Ho Park",
+        "Hyo Jin Yang",
+        "Min Woo Kim",
+        "Dae Hwan Kim",
+        "Sung-Jin Choi",
+        "Yoon Jung Lee"
+      ],
+      "venue": "Microstructures",
+      "year": 2026,
+      "volume": "6",
+      "doi": "10.20517/microstructures.2025.140",
+      "doi_url": "https://doi.org/10.20517/microstructures.2025.140",
+      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_1",
+      "source_urls": [
+        "https://silk.kookmin.ac.kr/myboard/sub3_1",
+        "https://doi.org/10.20517/microstructures.2025.140",
+        "https://api.crossref.org/works/10.20517/microstructures.2025.140",
+        "https://www.oaepublish.com/articles/microstructures.2025.140"
+      ],
+      "selected": false,
+      "bibliographic_details": "6(1), 2026006",
+      "issue": "1",
+      "article_number": "2026006"
+    },
+    {
+      "id": "conference-kcs2026-park-underlap",
+      "type": "conference",
+      "title": "End-to-End Process-to-Application Demonstration of Variability Engineered Underlap CNT Network FETs for PUFs",
+      "authors": "J. W. Park, H. Lee, S.-J. Park, J. Y. Im, S. Jeong, Y. Kim, D. H. Kim, Y. J. Lee, M.-H. Kang, S.-J. Choi",
+      "authors_list": [
+        "J. W. Park",
+        "H. Lee",
+        "S.-J. Park",
+        "J. Y. Im",
+        "S. Jeong",
+        "Y. Kim",
+        "D. H. Kim",
+        "Y. J. Lee",
+        "M.-H. Kang",
+        "S.-J. Choi"
+      ],
+      "venue": "The 33rd Korean Conference on Semiconductors (KCS)",
       "year": 2026,
       "doi": null,
       "doi_url": null,
-      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_1",
+      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_2",
       "source_urls": [
-        "https://silk.kookmin.ac.kr/myboard/sub3_1"
+        "https://silk.kookmin.ac.kr/myboard/sub3_2",
+        "https://kcsconference.org/2026/download/program/KCS2026_FN_Poster_FP_260130.pdf#page=10"
       ],
       "selected": false,
       "bibliographic_details": ""
     },
     {
-      "id": "journal-96dd82289335",
-      "type": "journal",
-      "title": "Characterization of Low-Temperature Intrinsic Field-Effect Mobility With Contact Resistances in Amorphous InGaZnO Thin Film Transistors",
-      "authors": "H. Kim, J. Y. Park, S. H. Han, H. Yang, Y. J. Lee, S.-J. Choi, D. H. Kim, J.-H. Bae, D. M. Kim",
+      "id": "conference-kcs2026-jeong-stacking",
+      "type": "conference",
+      "title": "A New Paradigm of Carbon Nanotube Transistors: Multi-Valued Logic through Vertical Stacking",
+      "authors": "S. Jeong, H. Lee, S.-J. Park, J. Y. Im, J. W. Park, Y. Kim, D. H. Kim, Y. J. Lee, S.-J. Choi",
       "authors_list": [
-        "H. Kim",
-        "J. Y. Park",
-        "S. H. Han",
+        "S. Jeong",
+        "H. Lee",
+        "S.-J. Park",
+        "J. Y. Im",
+        "J. W. Park",
+        "Y. Kim",
+        "D. H. Kim",
+        "Y. J. Lee",
+        "S.-J. Choi"
+      ],
+      "venue": "The 33rd Korean Conference on Semiconductors (KCS)",
+      "year": 2026,
+      "doi": null,
+      "doi_url": null,
+      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_2",
+      "source_urls": [
+        "https://silk.kookmin.ac.kr/myboard/sub3_2",
+        "https://kcsconference.org/2026/download/program/KCS2026_FN_Poster_FP_260130.pdf#page=9"
+      ],
+      "selected": false,
+      "bibliographic_details": ""
+    },
+    {
+      "id": "conference-kcs2026-lee-biristor",
+      "type": "conference",
+      "title": "Numerically Stable Compact Model of Bistable Resistor (Biristor) for Circuit and Array-Level Applications",
+      "authors": "H. Lee, J. W. Park, S. Jeong, J. Y. Im, S.-J. Park, Y. Kim, Y. J. Lee, D. H. Kim, J. Han, S. Oh, Y. Kim, S.-J. Choi",
+      "authors_list": [
+        "H. Lee",
+        "J. W. Park",
+        "S. Jeong",
+        "J. Y. Im",
+        "S.-J. Park",
+        "Y. Kim",
+        "Y. J. Lee",
+        "D. H. Kim",
+        "J. Han",
+        "S. Oh",
+        "Y. Kim",
+        "S.-J. Choi"
+      ],
+      "venue": "The 33rd Korean Conference on Semiconductors (KCS)",
+      "year": 2026,
+      "doi": null,
+      "doi_url": null,
+      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_2",
+      "source_urls": [
+        "https://silk.kookmin.ac.kr/myboard/sub3_2"
+      ],
+      "selected": false,
+      "bibliographic_details": ""
+    },
+    {
+      "id": "conference-kcs2026-im-hump",
+      "type": "conference",
+      "title": "Tuning the Hump into Logic: Ternary MVL via a-IGZO TFTs",
+      "authors": "J. Y. Im, S.-J. Park, H. Lee, J. W. Park, S. Jeong, Y. Kim, D. H. Kim, Y. J. Lee, S.-J. Choi",
+      "authors_list": [
+        "J. Y. Im",
+        "S.-J. Park",
+        "H. Lee",
+        "J. W. Park",
+        "S. Jeong",
+        "Y. Kim",
+        "D. H. Kim",
+        "Y. J. Lee",
+        "S.-J. Choi"
+      ],
+      "venue": "The 33rd Korean Conference on Semiconductors (KCS)",
+      "year": 2026,
+      "doi": null,
+      "doi_url": null,
+      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_2",
+      "source_urls": [
+        "https://silk.kookmin.ac.kr/myboard/sub3_2"
+      ],
+      "selected": false,
+      "bibliographic_details": ""
+    },
+    {
+      "id": "conference-kcs2026-yang-domain",
+      "type": "conference",
+      "title": "Domain-Engineered Hf0.5Zr0.5O2 Ferroelectric Tunnel Junction with Oxygen Vacancy Suppression for Enhanced Endurance",
+      "authors": "H. Yang, S. Park, M. Kim, D. H. Kim, S.-J. Choi, Y. J. Lee",
+      "authors_list": [
         "H. Yang",
+        "S. Park",
+        "M. Kim",
+        "D. H. Kim",
+        "S.-J. Choi",
+        "Y. J. Lee"
+      ],
+      "venue": "The 33rd Korean Conference on Semiconductors (KCS)",
+      "year": 2026,
+      "doi": null,
+      "doi_url": null,
+      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_2",
+      "source_urls": [
+        "https://silk.kookmin.ac.kr/myboard/sub3_2"
+      ],
+      "selected": false,
+      "bibliographic_details": ""
+    },
+    {
+      "id": "conference-kcs2026-lee-hydrogen",
+      "type": "conference",
+      "title": "Correlation of Hydrogen and Oxygen Composition with Transition Region Voltage in Oxide TFTs",
+      "authors": "J. Lee, S. Eo, J. W. Lee, C. Kim, S.-J. Choi, Y. J. Lee, J. Jang, J. H. Baeck, B. D. Ahn, J. U. Bae, S. Y. Yoon, D. H. Kim",
+      "authors_list": [
+        "J. Lee",
+        "S. Eo",
+        "J. W. Lee",
+        "C. Kim",
+        "S.-J. Choi",
+        "Y. J. Lee",
+        "J. Jang",
+        "J. H. Baeck",
+        "B. D. Ahn",
+        "J. U. Bae",
+        "S. Y. Yoon",
+        "D. H. Kim"
+      ],
+      "venue": "The 33rd Korean Conference on Semiconductors (KCS)",
+      "year": 2026,
+      "doi": null,
+      "doi_url": null,
+      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_2",
+      "source_urls": [
+        "https://silk.kookmin.ac.kr/myboard/sub3_2"
+      ],
+      "selected": false,
+      "bibliographic_details": ""
+    },
+    {
+      "id": "conference-kcs2026-lee-hysteresis",
+      "type": "conference",
+      "title": "Correlation between temperature-dependent ID-VDS hysteresis, Schottky barrier non-quasi static characteristics, and trap distribution in IGZO vertical channel transistors",
+      "authors": "J. W. Lee, W. Kim, S. H. Jeon, S. H. Noh, J. Lee, C. Kim, Y. J. Lee, S.-J. Choi, Y. Lim, M. H. Cho, P. Yun, D. Ha, D. H. Kim",
+      "authors_list": [
+        "J. W. Lee",
+        "W. Kim",
+        "S. H. Jeon",
+        "S. H. Noh",
+        "J. Lee",
+        "C. Kim",
         "Y. J. Lee",
         "S.-J. Choi",
-        "D. H. Kim",
-        "J.-H. Bae",
-        "D. M. Kim"
+        "Y. Lim",
+        "M. H. Cho",
+        "P. Yun",
+        "D. Ha",
+        "D. H. Kim"
       ],
-      "venue": "IEEE Transactions on Electron Devices",
+      "venue": "The 33rd Korean Conference on Semiconductors (KCS)",
       "year": 2026,
-      "doi": "10.1109/TED.2026.3691120",
-      "doi_url": "https://doi.org/10.1109/TED.2026.3691120",
-      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_1",
+      "doi": null,
+      "doi_url": null,
+      "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_2",
       "source_urls": [
-        "https://silk.kookmin.ac.kr/myboard/sub3_1"
+        "https://silk.kookmin.ac.kr/myboard/sub3_2"
       ],
       "selected": false,
       "bibliographic_details": ""
@@ -937,34 +1438,36 @@
       "id": "journal-9575b69966db",
       "type": "journal",
       "title": "Dual-Gate Carbon Nanotube Field Effect Transistors for Physically Unclonable Functional Applications",
-      "authors": "J. Y. Im, H.-I. Yang, J. W. Park, H. Lee, S. J. Park, S. Jeong, D. M. Kim, D, H. Kim, M.-H. Kang, Y. J. Lee, S.-J. Choi",
+      "authors": "Jeong Yeon Im, Hyo-In Yang, Ji Won Park, Hanbin Lee, So Jeong Park, Seonghyeon Jeong, Dong Myong Kim, Dae Hwan Kim, Min-Ho Kang, Yoon Jung Lee, Sung-Jin Choi",
       "authors_list": [
-        "J. Y. Im",
-        "H.-I. Yang",
-        "J. W. Park",
-        "H. Lee",
-        "S. J. Park",
-        "S. Jeong",
-        "D. M. Kim",
-        "D",
-        "H. Kim",
-        "M.-H. Kang",
-        "Y. J. Lee",
-        "S.-J. Choi"
+        "Jeong Yeon Im",
+        "Hyo-In Yang",
+        "Ji Won Park",
+        "Hanbin Lee",
+        "So Jeong Park",
+        "Seonghyeon Jeong",
+        "Dong Myong Kim",
+        "Dae Hwan Kim",
+        "Min-Ho Kang",
+        "Yoon Jung Lee",
+        "Sung-Jin Choi"
       ],
-      "venue": "ACS Appl. Mater. Interfaces",
+      "venue": "ACS Applied Materials & Interfaces",
       "year": 2025,
       "volume": "17",
       "pages": "40906–40914",
-      "doi": null,
-      "doi_url": null,
+      "doi": "10.1021/acsami.5c05874",
+      "doi_url": "https://doi.org/10.1021/acsami.5c05874",
       "source_url": "https://silk.kookmin.ac.kr/myboard/sub3_1",
       "source_urls": [
         "https://silk.kookmin.ac.kr/myboard/sub3_1",
-        "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7epJAS4AAAAJ&cstart=800&pagesize=100&citation_for_view=7epJAS4AAAAJ:S83XeSXEtNwC"
+        "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7epJAS4AAAAJ&cstart=800&pagesize=100&citation_for_view=7epJAS4AAAAJ:S83XeSXEtNwC",
+        "https://doi.org/10.1021/acsami.5c05874",
+        "https://api.crossref.org/works/10.1021/acsami.5c05874"
       ],
       "selected": false,
-      "bibliographic_details": "vol. 17, pp 40906-40914"
+      "bibliographic_details": "17(28), 40906–40914",
+      "issue": "28"
     },
     {
       "id": "journal-b847b7b23ddb",
@@ -4111,32 +4614,38 @@
       "id": "journal-2e87d38cef2b",
       "type": "journal",
       "title": "Wafer-Scale Carbon Nanotube Network Transistors",
-      "authors": "Y. Lee, J. Yoon, H.-J. Kim, G.-H. Park, J. W. Jeon, D. H. Kim, D. M. Kim, M.-H. Kang*, and S.-J. Choi* (*co-corresponding authors)",
+      "authors": "Yongwoo Lee, Jinsu Yoon, Hyo-Jin Kim, Geon-Hwi Park, Ju Won Jeon, Dae Hwan Kim, Dong Myong Kim, Min-Ho Kang, Sung-Jin Choi",
       "authors_list": [
-        "Y. Lee",
-        "J. Yoon",
-        "H.-J. Kim",
-        "G.-H. Park",
-        "J. W. Jeon",
-        "D. H. Kim",
-        "D. M. Kim",
-        "M.-H. Kang*",
-        "S.-J. Choi* (*co-corresponding authors)"
+        "Yongwoo Lee",
+        "Jinsu Yoon",
+        "Hyo-Jin Kim",
+        "Geon-Hwi Park",
+        "Ju Won Jeon",
+        "Dae Hwan Kim",
+        "Dong Myong Kim",
+        "Min-Ho Kang",
+        "Sung-Jin Choi"
       ],
       "venue": "Nanotechnology",
       "year": 2020,
       "volume": "31",
       "issue": "46",
-      "pages": "465303",
       "doi": "10.1088/1361-6528/abac31",
       "doi_url": "https://doi.org/10.1088/1361-6528/abac31",
       "source_url": "https://silk.kookmin.ac.kr/shop_contents/myboard_list.htm?page=3&myboard_code=sub3_1",
       "source_urls": [
         "https://silk.kookmin.ac.kr/shop_contents/myboard_list.htm?page=3&myboard_code=sub3_1",
-        "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7epJAS4AAAAJ&cstart=400&pagesize=100&citation_for_view=7epJAS4AAAAJ:DvbUhBKpgQUC"
+        "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=7epJAS4AAAAJ&cstart=400&pagesize=100&citation_for_view=7epJAS4AAAAJ:DvbUhBKpgQUC",
+        "https://doi.org/10.1088/1361-6528/abac31",
+        "https://silk.kookmin.ac.kr/img_up/shop_pds/kmusilk/contents/myboard/lee_2020_nanotechnology_31_4653032.pdf#page=4"
       ],
       "selected": false,
-      "bibliographic_details": "vol. 31, no. 46, p. 465303"
+      "bibliographic_details": "31(46), 465303",
+      "corresponding_authors": [
+        "M.-H. Kang",
+        "S.-J. Choi"
+      ],
+      "article_number": "465303"
     },
     {
       "id": "journal-a19057b4c51f",
@@ -15443,6 +15952,68 @@
   ],
   "media": [
     {
+      "id": "top-scientists-2026",
+      "date": "2026-10-27",
+      "year": 2026,
+      "category": "Recognition",
+      "title_en": "Sung-Jin Choi recognized among the world’s top 2% of scientists",
+      "summary_en": "The 2026 Stanford–Elsevier rankings list Sung-Jin Choi in applied physics for both career-long and single-year citation impact.",
+      "featured": true,
+      "attribution": "Kookmin University’s announcement covers the 2026 edition of the Stanford–Elsevier citation rankings.",
+      "sources": [
+        {
+          "publisher": "Kookmin University",
+          "publisher_ko": "국민대학교",
+          "type": "University news",
+          "date": "2026-10-27",
+          "title_ko": "국민대 최성진 교수, ‘세계 최상위 2% 연구자’ 6년 연속 선정",
+          "url": "https://kookmin.ac.kr/comm/board/user/be8e117863cfd580d7ed5931a799207c/view.do?dataSeq=1077178"
+        }
+      ]
+    },
+    {
+      "id": "ferroelectric-crossbar-2026",
+      "date": "2026-07-31",
+      "year": 2026,
+      "category": "Research",
+      "title_en": "Ferroelectric memory cells double as selectors",
+      "summary_en": "A collaboration reported in Nature Communications used an array of 121 memory cells to store patterns. Each cell controls the direction of current, eliminating the need for a separate selector.",
+      "featured": true,
+      "attribution": "Sung-Jin Choi co-authored the Nature Communications paper (doi:10.1038/s41467-026-70727-2). The article covers the collaboration. S!LK republished it on July 31.",
+      "sources": [
+        {
+          "publisher": "S!LK · Asia Economy",
+          "publisher_ko": "국민대학교 S!LK · 아시아경제",
+          "type": "Press coverage",
+          "date": "2026-07-31",
+          "title_ko": "AI 반도체 최대 난제 풀었다…선택소자 없는 초저전력 뉴로모픽 구현",
+          "url": "https://silk.kookmin.ac.kr/bbs_shop/read.htm?auto_frame=&board_code=board4_1&cate_sub_idx=0&idx=101485&key=&list_mode=board&me_popup=0&page=&search_first_subject=&search_key="
+        }
+      ],
+      "publication_id": "journal-33e41a55546e"
+    },
+    {
+      "id": "ha-ftj-cover-2026",
+      "date": "2026-07-23",
+      "year": 2026,
+      "category": "Research",
+      "title_en": "Ferroelectric tunnel junctions on the cover of ACS Applied Electronic Materials",
+      "summary_en": "First author Sanghun Ha and colleagues improved the endurance of ferroelectric tunnel junctions by controlling domains and oxygen vacancies. Sung-Jin Choi co-authored the study, featured on a supplementary cover of ACS Applied Electronic Materials.",
+      "featured": false,
+      "attribution": "The university identifies Sanghun Ha as first author, Yoon Jung Lee as corresponding author and Sung-Jin Choi as a collaborator.",
+      "sources": [
+        {
+          "publisher": "Kookmin University",
+          "publisher_ko": "국민대학교",
+          "type": "University news",
+          "date": "2026-07-23",
+          "title_ko": "미국화학회 국제학술지 제1저자 논문 게재 / 하상훈(일반대학원 지능형반도체및디스플레이학과 석사과정) 학생",
+          "url": "https://kookmin.ac.kr/comm/board/user/be8e117863cfd580d7ed5931a799207c/view.do?dataSeq=1076935"
+        }
+      ],
+      "publication_id": "journal-4f92144b0f80"
+    },
+    {
       "id": "ieee-student-awards-2025",
       "date": "2025-12-18",
       "year": 2025,
@@ -15489,6 +16060,27 @@
           "url": "https://biz.newdaily.co.kr/site/data/html/2025/10/17/2025101700380.html"
         }
       ]
+    },
+    {
+      "id": "im-cnt-cover-2025",
+      "date": "2025-09-08",
+      "year": 2025,
+      "category": "Team news",
+      "title_en": "Jeong Yeon Im’s CNT security research appears on an ACS journal cover",
+      "summary_en": "Jeong Yeon Im and colleagues used differences between carbon nanotube transistors on an 8-inch wafer to generate security keys. ACS Applied Materials & Interfaces featured the work on its cover.",
+      "featured": false,
+      "attribution": "S!LK highlighted the July 2025 cover on September 8. Jeong Yeon Im is the first author and Sung-Jin Choi is her adviser.",
+      "sources": [
+        {
+          "publisher": "Kookmin University · S!LK",
+          "publisher_ko": "국민대학교 S!LK",
+          "type": "University news",
+          "date": "2025-09-08",
+          "title_ko": "세계적 과학저널 1저자 논문 게재 및 표지 선정 / 임정연 (일반대학원 지능형반도체및디스플레이학과 석사과정 24) 학생",
+          "url": "https://silk.kookmin.ac.kr/bbs_shop/read.htm?auto_frame=&board_code=board4_1&cate_sub_idx=0&idx=92666&key=&list_mode=board&me_popup=0&page=&search_first_subject=&search_key="
+        }
+      ],
+      "publication_id": "journal-9575b69966db"
     },
     {
       "id": "ieee-student-awards-2024",
@@ -15807,6 +16399,26 @@
   ],
   "research_reading": [
     {
+      "publication_id": "journal-d266b5fb3cc3",
+      "research_theme": "transistors-3d",
+      "year": 2026,
+      "title": "Oxygen-vacancy-rich plasma-modified regions enable monolithic ternary logic in amorphous oxide transistors",
+      "journal": "Materials Horizons",
+      "journal_abbreviation": "Mater. Horiz.",
+      "doi": "10.1039/D6MH02102F",
+      "url": "https://doi.org/10.1039/D6MH02102F"
+    },
+    {
+      "publication_id": "journal-444221118d03",
+      "research_theme": "memory-neuromorphic",
+      "year": 2026,
+      "title": "Oxygen-Scavenging-Driven Interlayer Engineering for Balancing Linearity and Retention in IGZO Synaptic Memristors",
+      "journal": "Advanced Electronic Materials",
+      "journal_abbreviation": "Adv. Electron. Mater.",
+      "doi": "10.1002/aelm.70579",
+      "url": "https://doi.org/10.1002/aelm.70579"
+    },
+    {
       "id": "im-2025-laser-silicon-nanosheet",
       "title": "Low-Temperature Laser-Crystallized Silicon Nanosheet Field Effect Transistors Enabling Monolithic 3D Integration",
       "short_title": "Laser-crystallized silicon for 3D integration",
@@ -16090,69 +16702,55 @@
     }
   },
   "hero": {
-    "title": "Carbon nanotubes. Three-dimensional devices.",
-    "subtitle": "From nanoscale channels to fabricated transistor architectures.",
+    "title": "From an 8-inch wafer to a carbon nanotube network",
+    "subtitle": "Adapted from Fig. 2(a, d, e), Y. Lee et al., Nanotechnology 31, 465303 (2020). © 2020 IOP Publishing Ltd.",
+    "source_url": "https://doi.org/10.1088/1361-6528/abac31",
+    "publication_id": "journal-2e87d38cef2b",
+    "layout": "wafer",
     "main_figure": {
-      "src": "assets/selected/fincnt2016-p2-i1.png",
-      "width": 1000,
-      "height": 681,
-      "label": "Fig. 1a · 3D CNT transistor",
-      "alt": "Schematic of a three-dimensional fin-structured CNT transistor",
+      "src": "cnt-wafer-2020.png",
+      "width": 803,
+      "height": 718,
       "crop": [
-        0,
-        0,
-        482,
-        310
+        43,
+        42,
+        379,
+        353
       ],
-      "source_url": "https://doi.org/10.1021/acsnano.6b05429",
-      "pdf_url": "https://silk.kookmin.ac.kr/img_up/shop_pds/kmusilk/contents/myboard/acsnano2e6b054291.pdf",
-      "omit_regions": [
-        [
-          0,
-          0,
-          44,
-          36
-        ]
-      ]
+      "label": "Wafer",
+      "alt": "Fabricated 8-inch wafer with arrays of carbon nanotube transistors",
+      "source_url": "https://doi.org/10.1088/1361-6528/abac31",
+      "pdf_url": "https://silk.kookmin.ac.kr/img_up/shop_pds/kmusilk/contents/myboard/lee_2020_nanotechnology_31_4653032.pdf#page=4"
     },
     "detail_figure": {
-      "src": "assets/selected/fincnt2016-p2-i1.png",
-      "width": 1000,
-      "height": 681,
-      "label": "Fig. 1e · Device micrograph",
-      "alt": "Scanning electron micrograph of the fabricated fin CNT channel",
+      "src": "cnt-wafer-2020.png",
+      "width": 803,
+      "height": 718,
       "crop": [
-        524,
-        0,
-        476,
-        454
+        300,
+        448,
+        250,
+        251
       ],
-      "source_url": "https://doi.org/10.1021/acsnano.6b05429",
-      "pdf_url": "https://silk.kookmin.ac.kr/img_up/shop_pds/kmusilk/contents/myboard/acsnano2e6b054291.pdf"
+      "label": "Device",
+      "alt": "Top view of a carbon nanotube network transistor",
+      "source_url": "https://doi.org/10.1088/1361-6528/abac31",
+      "pdf_url": "https://silk.kookmin.ac.kr/img_up/shop_pds/kmusilk/contents/myboard/lee_2020_nanotechnology_31_4653032.pdf#page=4"
     },
-    "source_url": "https://doi.org/10.1021/acsnano.6b05429",
     "additional_figure": {
-      "src": "assets/selected/fincnt2016-p3-i1.png",
-      "width": 1500,
-      "height": 990,
+      "src": "cnt-wafer-2020.png",
+      "width": 803,
+      "height": 718,
       "crop": [
-        0,
-        500,
-        474,
-        490
+        559,
+        448,
+        242,
+        251
       ],
-      "label": "Fig. 2b · Transfer characteristics",
-      "alt": "Transfer characteristics of planar and three-dimensional CNT transistors with different fin heights",
-      "source_url": "https://doi.org/10.1021/acsnano.6b05429",
-      "pdf_url": "https://silk.kookmin.ac.kr/img_up/shop_pds/kmusilk/contents/myboard/acsnano2e6b054291.pdf",
-      "omit_regions": [
-        [
-          0,
-          500,
-          46,
-          48
-        ]
-      ]
+      "label": "CNT network",
+      "alt": "Electron micrograph of the carbon nanotube network in the transistor channel",
+      "source_url": "https://doi.org/10.1088/1361-6528/abac31",
+      "pdf_url": "https://silk.kookmin.ac.kr/img_up/shop_pds/kmusilk/contents/myboard/lee_2020_nanotechnology_31_4653032.pdf#page=4"
     }
   },
   "hero_options": [
@@ -16261,12 +16859,13 @@
     }
   ],
   "scholar_metrics": {
-    "citations": 25825,
-    "h_index": 71,
-    "i10_index": 595,
-    "updated_at": "2026-09-23T05:57:30.694486+00:00",
+    "citations": 26215,
+    "h_index": 72,
+    "i10_index": 598,
+    "updated_at": "2026-12-12T11:07:02+00:00",
     "profile_url": "https://scholar.google.com/citations?user=7epJAS4AAAAJ&hl=en",
     "scope": "All time",
     "name": "Sung-Jin Choi"
-  }
+  },
+  "publication_highlight": "journal-d266b5fb3cc3"
 }
