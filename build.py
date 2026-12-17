@@ -44,17 +44,25 @@ def author_markup(s):
  s=E(s)
  return re.sub(r'(?<!\w)(Sung[- ]Jin Choi|S\.?\s*[-‐‑–]?\s*J\.?\s+Choi|최성진)(?!\w)',r'<strong>\1</strong>',s,flags=re.I)
 def pubrow(p,selected_label=False,catalog=False):
- url=p.get('doi_url') or ('https://doi.org/'+p['doi'] if p.get('doi') else p['source_url'])
+ url=p.get('doi_url') or ('https://doi.org/'+p['doi'] if p.get('doi') else p.get('source_url'))
  label='DOI ↗' if p.get('doi') else 'Source ↗'
+ title=ext(url,E(p['title'])) if url else E(p['title'])
+ link=ext(url,label) if url else ''
  search=' '.join(str(p.get(k) or '') for k in ['title','authors','venue','year','doi','status']).lower()
+ if p.get('keywords'):search+=' '+' '.join(p['keywords']).lower()
  attr=f' data-publication="{E(p["id"])}" data-search="{E(search)}" data-year="{E(p.get("year"))}" data-type="{E(p["type"])}" data-selected="{str(p.get("selected",False)).lower()}"' if catalog else ''
+ if catalog and (p.get('scientific_acceptance_date') or p['id']==C.get('publication_highlight')):
+  attr+=f' id="{E(p["id"])}"'
  venue=E(p['venue'])+' · '+E(p.get('year') or 'Year not listed')
  if p.get('volume'):
   venue+=' · '+E(p['volume'])+(f"({E(p['issue'])})" if p.get('issue') else '')
  if p.get('pages') or p.get('article_number'):
   venue+=(', ' if p.get('volume') else ' · ')+E(p.get('pages') or p['article_number'])
- if p.get('status'):venue+=' · '+E(p['status'])
- return f'''<article class="pub-row"{attr}><div class="pub-year">{E(p.get('year') or '—')}</div><div>{('<div class="pub-selected">Selected publication</div>' if selected_label else '')}<h3 class="pub-title">{ext(url,E(p['title']))}</h3><p class="pub-authors">{author_markup(p['authors'])}</p><p class="pub-venue">{venue}</p></div><div class="pub-actions">{ext(url,label)}<button type="button" data-cite="{E(p['id'])}" aria-label="Copy citation for {E(p['title'])}">Cite</button></div></article>'''
+ if p.get('scientific_acceptance_date'):
+  accepted=date.fromisoformat(p['scientific_acceptance_date'])
+  venue=E(p['venue'])+' · '+E(p['status'])+' · '+accepted.strftime('%d %B %Y')
+ elif p.get('status'):venue+=' · '+E(p['status'])
+ return f'''<article class="pub-row"{attr}><div class="pub-year">{E(p.get('year') or '—')}</div><div>{('<div class="pub-selected">Selected publication</div>' if selected_label else '')}<h3 class="pub-title">{title}</h3><p class="pub-authors">{author_markup(p['authors'])}</p><p class="pub-venue">{venue}</p></div><div class="pub-actions">{link}<button type="button" data-cite="{E(p['id'])}" aria-label="Copy citation for {E(p['title'])}">Cite</button></div></article>'''
 HIGHLIGHT_STYLE="""<style>
 .hero{padding-top:44px;padding-bottom:45px}
 .wafer-grid{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(0,1fr);gap:5%;align-items:center;max-width:530px;margin:0 auto;padding:14px 0}
@@ -80,9 +88,12 @@ def publication_highlight():
  p=PAPERS_BY_ID.get(C.get('publication_highlight'))
  if not p:return ''
  kicker='Recently accepted' if p.get('status')=='Accepted manuscript' else 'Recent publication'
+ if p.get('scientific_acceptance_date'):kicker=p['status']
  label=f'<span class="highlight-meta"><span class="section-label">{E(kicker)}</span><strong>{E(p["venue"])}</strong></span>'
  title=f'<span class="highlight-title">{E(p["title"])}</span><span class="highlight-arrow" aria-hidden="true">↗</span>'
- return '<aside id="recent-publication" aria-label="Recent publication">'+ext(p['doi_url'],label+title,'paper-highlight')+'</aside>'
+ link=(ext(p['doi_url'],label+title,'paper-highlight') if p.get('doi_url') else
+       f'<a class="paper-highlight" href="publications.html#{E(p["id"])}">{label}{title}</a>')
+ return '<aside id="recent-publication" aria-label="Recent publication">'+link+'</aside>'
 def home():
  areas=''.join(f'<a class="research-card" href="research.html#{r["id"]}"><div class="research-number">0{i+1}<span aria-hidden="true">↗</span></div><h3>{E(r["title"])}</h3><p>{E(r["short"])}</p></a>' for i,r in enumerate(P['research']))
  featured=[m for m in C["media"] if m.get("featured")][:3]

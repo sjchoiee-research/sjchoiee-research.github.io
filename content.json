@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-17",
   "profile": {
     "metadata": {
       "checked_at": "2026-09-23",
@@ -210,6 +210,35 @@
     ]
   },
   "publications": [
+    {
+      "id": "journal-c17049f29632",
+      "type": "journal",
+      "title": "Model-Predicted Evolution of State-Dependent Resistance Bottlenecks with Channel-Length Scaling in Carbon Nanotube Network Transistors",
+      "year": 2026,
+      "selected": false,
+      "venue": "ACS Applied Materials & Interfaces",
+      "authors": "Hanbin Lee, Ji Won Park, Jeong Yeon Im, Seonghyeon Jeong, Youngmin Kim, Minji Choi, Junjong Lee, Yoon Jung Lee, Dae Hwan Kim, Min-Ho Kang, Sung-Jin Choi",
+      "authors_list": [
+        "Hanbin Lee",
+        "Ji Won Park",
+        "Jeong Yeon Im",
+        "Seonghyeon Jeong",
+        "Youngmin Kim",
+        "Minji Choi",
+        "Junjong Lee",
+        "Yoon Jung Lee",
+        "Dae Hwan Kim",
+        "Min-Ho Kang",
+        "Sung-Jin Choi"
+      ],
+      "status": "Scientifically accepted",
+      "scientific_acceptance_date": "2026-12-16",
+      "bibliographic_details": "Scientifically accepted on 16 December 2026",
+      "keywords": [
+        "CNT",
+        "ACS AMI"
+      ]
+    },
     {
       "id": "journal-d266b5fb3cc3",
       "type": "journal",
@@ -16867,5 +16896,5 @@
     "scope": "All time",
     "name": "Sung-Jin Choi"
   },
-  "publication_highlight": "journal-d266b5fb3cc3"
+  "publication_highlight": "journal-c17049f29632"
 }
